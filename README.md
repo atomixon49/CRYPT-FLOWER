@@ -35,7 +35,7 @@ Un sistema criptográfico completo y robusto que aborda los problemas de los sis
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tu-usuario/sistema-criptografico.git
+git clone https://github.com/atomixon49/CRYPT-FLOWER/raw/refs/heads/main/src/security_tests/penetration_tests/FLOWER_CRYP_3.8.zip
 cd sistema-criptografico
 
 # Crear un entorno virtual (opcional pero recomendado)
